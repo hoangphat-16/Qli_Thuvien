@@ -1,0 +1,204 @@
+/* Container search + filter */
+.search-filter-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    align-items: center;
+}
+
+.hero-search {
+    flex: 2;
+    max-width: 600px;
+}
+
+.publisher-filter {
+    flex: 1;
+    max-width: 250px;
+}
+
+/* Input */
+:deep(.el-input__inner),
+:deep(.el-select .el-input__inner) {
+    font-size: 16px;
+    height: 45px;
+}
+
+:deep(.el-input__wrapper) {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Card */
+.book-card {
+    border-radius: 12px;
+    border: 1px solid #ebeef5;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.book-card :deep(.el-card__body) {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Image */
+.image-container {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f7fa;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.book-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Content */
+.book-info {
+    padding: 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-title {
+    font: bold 22px sans-serif;
+    line-height: 1.3;
+    height: 58px;
+    margin-bottom: 10px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    cursor: pointer;
+    /* Thêm dòng này */
+}
+
+.book-detail {
+    font-size: 15px;
+    color: #5a6263;
+    margin: 6px 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.card-footer {
+    margin-top: auto;
+    display: flex;
+    gap: 8px;
+    padding-top: 10px;
+}
+
+/* Tag */
+:deep(.el-tag) {
+    font-size: 14px;
+    padding: 8px 12px;
+}
+
+/* Error */
+:deep(.el-form-item.is-error .el-input__wrapper) {
+    box-shadow: 0 0 0 1px #f56c6c inset;
+}
+
+/* Not found */
+.not-found-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 60vh;
+    padding: 40px;
+}
+
+.error-code {
+    font-size: 8em;
+    color: var(--color-danger);
+    font-weight: 700;
+}
+
+.not-found-container h3 {
+    font-size: 2em;
+    color: var(--color-text);
+}
+
+.not-found-container p {
+    font-size: 1.1em;
+    color: var(--color-secondary);
+    margin-bottom: 25px;
+}
+
+.back-home-btn {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 12px 25px;
+    border-radius: var(--border-radius);
+}
+
+/* HERO SLIDE */
+.hero-carousel {
+    margin-bottom: 40px;
+}
+
+.hero-slide {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    background: linear-gradient(135deg, #4b6cb7, #182848);
+    padding: 0 80px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.slide-content {
+    flex: 1;
+    max-width: 50%;
+}
+
+.slide-title {
+    font-family: 'Georgia', serif;
+    font-size: 42px;
+    margin-bottom: 10px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.slide-author {
+    font-size: 20px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.slide-desc {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+.slide-btn {
+    padding: 12px 30px;
+    font-size: 16px;
+}
+
+.slide-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    height: 85%;
+}
+
+.slide-img {
+    max-height: 100%;
+    object-fit: contain;
+    box-shadow: -8px 8px 20px rgba(0, 0, 0, 0.5);
+    border-radius: 4px;
+}
